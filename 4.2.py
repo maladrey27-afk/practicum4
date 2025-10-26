@@ -1,0 +1,5 @@
+print ("Какие два слова передал первой радиограммой Александр Попов?")
+First=input ()
+Second=input ()
+if First == 'Генрих' and Second == 'Герц' : print ('Верно')
+else: print ('Неверно')
